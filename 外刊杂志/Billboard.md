@@ -2,13 +2,15 @@
 
 # Billboard
 
-**— · —**
+**公告牌 · 美国**
 
-[← 返回目录](../README.md) · [How It Works](How%20it%20works.md) · [Science](Science.md) · [Bluey](Bluey.md) · [Paint & Draw](Paint%20%26%20Draw.md) · [National Geographic Kids](National%20Geographic%20Kids.md) · [National Geographic Little Kids](National%20Geographic%20Little%20Kids.md) · [Storytime](Storytime.md) · [Time for Kids](Time%20for%20Kids.md) · [Eco Kids Planet](Eco%20Kids%20Planet.md) · [Guitar](Guitar.md) · [GQ](GQ.md) · [BBC](BBC.md) · [All](All.md)
+[← 返回目录](../README.md) · [How It Works](How%20it%20works.md) · [Science](Science.md) · [Bluey](Bluey.md) · [Paint & Draw](Paint%20%26%20Draw.md) · [National Geographic Kids](National%20Geographic%20Kids.md) · [National Geographic Little Kids](National%20Geographic%20Little%20Kids.md) · [Storytime](Storytime.md) · [Time for Kids](Time%20for%20Kids.md) · [Eco Kids Planet](Eco%20Kids%20Planet.md) · [Guitar World](Guitar%20World.md) · [GQ](GQ.md) · [BBC](BBC.md) · [All](All.md)
 
 </div>
 
 ---
+
+聚焦流行音乐产业与榜单动态的行业杂志，报道歌手动态、专辑发行、巡演市场和音乐商业趋势，设有榜单分析、艺人专访和产业观察等栏目，面向音乐从业者与流行乐迷。
 
 **2016 — 2026 · 11 份合集 · 89 个 PDF · 6.98 GB**
 

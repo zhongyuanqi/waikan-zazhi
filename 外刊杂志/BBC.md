@@ -2,13 +2,15 @@
 
 # BBC
 
-**— · —**
+**科学焦点 · 英国**
 
-[← 返回目录](../README.md) · [How It Works](How%20it%20works.md) · [Science](Science.md) · [Bluey](Bluey.md) · [Paint & Draw](Paint%20%26%20Draw.md) · [National Geographic Kids](National%20Geographic%20Kids.md) · [National Geographic Little Kids](National%20Geographic%20Little%20Kids.md) · [Storytime](Storytime.md) · [Time for Kids](Time%20for%20Kids.md) · [Eco Kids Planet](Eco%20Kids%20Planet.md) · [Guitar](Guitar.md) · [Billboard](Billboard.md) · [GQ](GQ.md) · [All](All.md)
+[← 返回目录](../README.md) · [How It Works](How%20it%20works.md) · [Science](Science.md) · [Bluey](Bluey.md) · [Paint & Draw](Paint%20%26%20Draw.md) · [National Geographic Kids](National%20Geographic%20Kids.md) · [National Geographic Little Kids](National%20Geographic%20Little%20Kids.md) · [Storytime](Storytime.md) · [Time for Kids](Time%20for%20Kids.md) · [Eco Kids Planet](Eco%20Kids%20Planet.md) · [Guitar World](Guitar%20World.md) · [Billboard](Billboard.md) · [GQ](GQ.md) · [All](All.md)
 
 </div>
 
 ---
+
+英国 BBC 出品的科普杂志，以图文并茂的方式解读科技、自然、人体与宇宙话题，设有问答、专题解析和前沿发现等栏目，适合对科学知识有好奇心的普通读者。
 
 **2020 — 2026 · 7 份合集 · 50 个 PDF · 4.75 GB**
 

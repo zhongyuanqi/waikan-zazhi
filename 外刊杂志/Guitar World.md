@@ -1,14 +1,16 @@
 <div align="center">
 
-# Guitar
+# Guitar World
 
-**— · —**
+**吉他世界 · 美国**
 
 [← 返回目录](../README.md) · [How It Works](How%20it%20works.md) · [Science](Science.md) · [Bluey](Bluey.md) · [Paint & Draw](Paint%20%26%20Draw.md) · [National Geographic Kids](National%20Geographic%20Kids.md) · [National Geographic Little Kids](National%20Geographic%20Little%20Kids.md) · [Storytime](Storytime.md) · [Time for Kids](Time%20for%20Kids.md) · [Eco Kids Planet](Eco%20Kids%20Planet.md) · [Billboard](Billboard.md) · [GQ](GQ.md) · [BBC](BBC.md) · [All](All.md)
 
 </div>
 
 ---
+
+面向吉他手与摇滚乐迷的乐器演奏杂志，内容涵盖设备评测、演奏技巧、乐手访谈和经典曲目解析，常设器材对比、教学专栏与录音棚探访等栏目，适合从入门到进阶的吉他爱好者阅读。
 
 **2014 — 2026 · 13 份合集 · 88 个 PDF · 5.74 GB**
 
