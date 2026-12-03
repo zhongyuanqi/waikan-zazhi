@@ -12,10 +12,11 @@
 
 面向吉他手与摇滚乐迷的乐器演奏杂志，内容涵盖设备评测、演奏技巧、乐手访谈和经典曲目解析，常设器材对比、教学专栏与录音棚探访等栏目，适合从入门到进阶的吉他爱好者阅读。
 
-**2014 — 2026 · 13 份合集 · 88 个 PDF · 5.74 GB**
+**2014 — 2027 · 14 份合集 · 89 个 PDF · 5.80 GB**
 
 | 年份 | 百度网盘 | 夸克网盘 | 城通网盘 | 提取码 |
 |:----:|:--------:|:--------:|:--------:|:-------|
+| **2027** | [下载](https://pan.baidu.com/s/1ROjVK_ZqXmo9VmvcVvZ0ug?pwd=jerj) | [下载](https://pan.quark.cn/s/dba1eb783ea3) | [下载](https://url38.ctfile.com/d/3404238-169802637-1804df?p=2727) | 百度 `jerj` · 城通 `2727` |
 | **2026** | [下载](https://pan.baidu.com/s/1jumj8Na9uAQqAqY4QY88TQ?pwd=d62y) | [下载](https://pan.quark.cn/s/55f37bcfff70) | [下载](https://url38.ctfile.com/d/3404238-169380063-70f339?p=2727) | 百度 `d62y` · 城通 `2727` |
 | **2025** | [下载](https://pan.baidu.com/s/1IbzB_IlPtO-bUATxCWPVZg?pwd=9z6g) | [下载](https://pan.quark.cn/s/9d6106cc004b) | [下载](https://url38.ctfile.com/d/3404238-169381336-20ab5d?p=2727) | 百度 `9z6g` · 城通 `2727` |
 | **2024** | [下载](https://pan.baidu.com/s/1b2lJjUJHHIlKEYA1PTe-TQ?pwd=5tci) | [下载](https://pan.quark.cn/s/2bb671f5ab49) | [下载](https://url38.ctfile.com/d/3404238-169383558-11d666?p=2727) | 百度 `5tci` · 城通 `2727` |

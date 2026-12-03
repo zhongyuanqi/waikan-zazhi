@@ -7,8 +7,8 @@
 按刊物、按年份整理。点刊物名进去，逐年取链。资源存放于百度网盘 / 夸克网盘 / 城通网盘，仓库只做索引，不存储文件。
 
 ![刊物](https://img.shields.io/badge/%E5%88%8A%E7%89%A9-14-17171A?style=flat-square)
-![年度合集](https://img.shields.io/badge/%E5%B9%B4%E5%BA%A6%E5%90%88%E9%9B%86-134-17171A?style=flat-square)
-![更新](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E6%9B%B4%E6%96%B0-2026.11.29-D9472F?style=flat-square)
+![年度合集](https://img.shields.io/badge/%E5%B9%B4%E5%BA%A6%E5%90%88%E9%9B%86-135-17171A?style=flat-square)
+![更新](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E6%9B%B4%E6%96%B0-2026.12.04-D9472F?style=flat-square)
 
 </div>
 
@@ -27,13 +27,13 @@
 | 07 | [**Storytime**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/Storytime.md) | 故事时光 | 儿童 | 2018 — 2026 | 9 | 72 个 PDF · 2.05 GB |
 | 08 | [**Time for Kids**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/Time%20for%20Kids.md) | 时代儿童周刊 | 时事 | 2021 — 2026 | 6 | 83 个 PDF · 0.56 GB |
 | 09 | [**Eco Kids Planet**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/Eco%20Kids%20Planet.md) | 生态星球 | 科普 | 2021 — 2026 | 6 | 37 个 PDF · 0.70 GB |
-| 10 | [**Guitar World**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/Guitar%20World.md) | 吉他世界 | 音乐 | 2014 — 2026 | 13 | 88 个 PDF · 5.74 GB |
+| 10 | [**Guitar World**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/Guitar%20World.md) | 吉他世界 | 音乐 | 2014 — 2027 | 14 | 89 个 PDF · 5.80 GB |
 | 11 | [**Billboard**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/Billboard.md) | 公告牌 | 音乐 | 2016 — 2026 | 11 | 89 个 PDF · 6.98 GB |
 | 12 | [**GQ**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/GQ.md) | 智族男士 | 时尚 | 2014 — 2026 | 14 | 74 个 PDF · 8.20 GB |
 | 13 | [**BBC Science Focus**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/BBC%20Science%20Focus.md) | 科学焦点 | 科普 | 2020 — 2026 | 7 | 50 个 PDF · 4.75 GB |
-| 14 | [**All About History**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/All%20About%20History.md) | 历史百科 | 历史 | 2020 — 2027 | 8 | 95 个 PDF · 7.50 GB |
+| 14 | [**All About History**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/All%20About%20History.md) | 历史百科 | 历史 | 2020 — 2027 | 8 | 181 个 PDF · 19.10 GB |
 
-共 14 种刊物、134 份年度合集、1,818 个 PDF、96.31 GB。每本刊物的年份表都按**从新到旧**排列，第一行就是最新。
+共 14 种刊物、135 份年度合集、1,905 个 PDF、107.97 GB。每本刊物的年份表都按**从新到旧**排列，第一行就是最新。
 
 ---
 
@@ -73,6 +73,7 @@ waikan-zazhi/
 
 | 日期 | 内容 |
 |:-----|:-----|
+| 2026-12-04 | 《Guitar World》补齐 1 个年份（2027） |
 | 2026-11-29 | 《All About History》补齐 1 个年份（2024）；《Guitar World》名称统一；补齐 5 本刊物的中文名、类型与简介；BBC 更名为 BBC Science Focus、All 更名为 All About History（刊名统一为全名） |
 | 2026-11-28 | 《All About History》补齐 1 个年份（2022）；《All About History》补齐 1 个年份（2025）；《All About History》补齐 1 个年份（2021）；《All About History》补齐 1 个年份（2020） |
 | 2026-11-27 | 《GQ》补齐 1 个年份（2014）；《GQ》补齐 1 个年份（2016）；新增《All About History》，共 3 份年度合集 |

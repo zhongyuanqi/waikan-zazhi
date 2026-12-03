@@ -12,7 +12,7 @@
 
 面向历史爱好者的知识类杂志，围绕古代文明、战争史、人物传奇和社会变迁展开叙述，常设专题特写、时间线梳理和历史谜题等栏目，以通俗方式呈现历史研究的趣味。
 
-**2020 — 2027 · 8 份合集 · 95 个 PDF · 7.50 GB**
+**2020 — 2027 · 8 份合集 · 181 个 PDF · 19.10 GB**
 
 | 年份 | 百度网盘 | 夸克网盘 | 城通网盘 | 提取码 |
 |:----:|:--------:|:--------:|:--------:|:-------|
@@ -20,7 +20,7 @@
 | **2026** | [下载](https://pan.baidu.com/s/189rI-w01S2IFQRSMW0Lvjg?pwd=4sbs) | [下载](https://pan.quark.cn/s/fedb5c14d32b) | [下载](https://url38.ctfile.com/d/3404238-169656052-42346a?p=2727) | 百度 `4sbs` · 城通 `2727` |
 | **2025** | [下载](https://pan.baidu.com/s/1AnNEkr29GBsPxM57FOHxNw?pwd=aueq) | [下载](https://pan.quark.cn/s/746c8310969c) | [下载](https://url38.ctfile.com/d/3404238-169660564-ac8094?p=2727) | 百度 `aueq` · 城通 `2727` |
 | **2024** | [下载](https://pan.baidu.com/s/1TSyB73raZMNkl6FmxwAAxQ?pwd=7bke) | [下载](https://pan.quark.cn/s/ab98931fefed) | [下载](https://url38.ctfile.com/d/3404238-169688513-e3c495?p=2727) | 百度 `7bke` · 城通 `2727` |
-| **2023** | [下载](https://pan.baidu.com/s/1GDEDKMtMpZLiahi54XCXrw?pwd=iywg) | [下载](https://pan.quark.cn/s/217eda3d4590) | [下载](https://url38.ctfile.com/d/3404238-169656085-24385d?p=2727) | 百度 `iywg` · 城通 `2727` |
+| **2023** | [下载](https://pan.baidu.com/s/1Af3dLUo5GJ5pTwveUCH0HQ?pwd=myn7) | [下载](https://pan.quark.cn/s/217eda3d4590) | [下载](https://url38.ctfile.com/d/3404238-169656085-24385d?p=2727) | 百度 `myn7` · 城通 `2727` |
 | **2022** | [下载](https://pan.baidu.com/s/1kN9L0DATnXnUTsSIEq61iA?pwd=4pja) | [下载](https://pan.quark.cn/s/b7d2ba980b05) | [下载](https://url38.ctfile.com/d/3404238-169659080-36d4e0?p=2727) | 百度 `4pja` · 城通 `2727` |
 | **2021** | [下载](https://pan.baidu.com/s/155hPgBsRpU9Psq2c37cqLA?pwd=i95j) | [下载](https://pan.quark.cn/s/ac90d5cd8f12) | [下载](https://url38.ctfile.com/d/3404238-169665099-8a400e?p=2727) | 百度 `i95j` · 城通 `2727` |
 | **2020** | [下载](https://pan.baidu.com/s/1xGzzxPfcPVI-Mjon_XYqZA?pwd=aaz2) | [下载](https://pan.quark.cn/s/a2d6bacdc7b8) | [下载](https://url38.ctfile.com/d/3404238-169665508-e2ffe7?p=2727) | 百度 `aaz2` · 城通 `2727` |
