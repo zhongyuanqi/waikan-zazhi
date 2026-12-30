@@ -32,7 +32,7 @@
 | 12 | [**GQ**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/GQ.md) | 智族男士 | 时尚 | 2014 — 2026 | 14 | 74 个 PDF · 8.20 GB |
 | 13 | [**BBC Science Focus**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/BBC%20Science%20Focus.md) | 科学焦点 | 科普 | 2020 — 2026 | 7 | 50 个 PDF · 4.75 GB |
 | 14 | [**All About History**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/All%20About%20History.md) | 历史百科 | 历史 | 2020 — 2027 | 8 | 181 个 PDF · 19.10 GB |
-| 15 | [**The**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/The.md) | 华盛顿邮报 | 时事 | 2026 — 2026 | 1 | 100 个 PDF · 2.73 GB |
+| 15 | [**The Washington Post**](%E5%A4%96%E5%88%8A%E6%9D%82%E5%BF%97/The%20Washington%20Post.md) | 华盛顿邮报 | 时事 | 2026 — 2026 | 1 | 100 个 PDF · 2.73 GB |
 
 共 15 种刊物、136 份年度合集、2,005 个 PDF、110.70 GB。每本刊物的年份表都按**从新到旧**排列，第一行就是最新。
 
@@ -66,7 +66,7 @@ waikan-zazhi/
     ├── GQ.md
     ├── BBC Science Focus.md
     ├── All About History.md
-    └── The.md
+    └── The Washington Post.md
 ```
 
 ---
@@ -75,6 +75,7 @@ waikan-zazhi/
 
 | 日期 | 内容 |
 |:-----|:-----|
+| 2026-12-30 | The 更名为 The Washington Post（刊名统一为全名） |
 | 2026-12-08 | 新增《The》，共 1 份年度合集 |
 | 2026-12-04 | 《Guitar World》补齐 1 个年份（2027） |
 | 2026-11-29 | 《All About History》补齐 1 个年份（2024）；《Guitar World》名称统一；补齐 5 本刊物的中文名、类型与简介；BBC 更名为 BBC Science Focus、All 更名为 All About History（刊名统一为全名） |
